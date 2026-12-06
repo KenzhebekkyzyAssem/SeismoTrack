@@ -1,0 +1,270 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --background: #0B0F19;
+    --surface: #111827;
+    --card: #151D2D;
+    --border: #263247;
+    --primary: #818CF8;
+    --text: #F8FAFC;
+    --muted: #94A3B8;
+}
+
+html, body, .stApp {
+    font-family: 'Inter', sans-serif;
+}
+
+.stApp {
+    background: var(--background);
+}
+
+.block-container {
+    max-width: 1700px;
+    padding: 2rem 3rem;
+}
+
+
+[data-testid="stSidebar"] {
+    background: #101624;
+    border-right: 1px solid var(--border);
+}
+
+[data-testid="stSidebar"] h1 {
+    color: var(--primary);
+    font-size: 28px;
+    font-weight: 800;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] {
+    gap: 8px;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label {
+    padding: 12px 16px;
+    border-radius: 8px;
+    transition: background 0.2s ease;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label:hover {
+    background: #202940;
+}
+
+[data-testid="stSidebar"] label:has(input:checked) {
+    background: #252B50;
+    border: 1px solid #454D88;
+}
+
+
+h1 {
+    color: var(--text);
+    font-size: 36px !important;
+    font-weight: 800 !important;
+    letter-spacing: -1.5px;
+}
+
+h2 {
+    font-size: 24px !important;
+    font-weight: 700 !important;
+}
+
+h3 {
+    font-size: 19px !important;
+    font-weight: 600 !important;
+}
+
+
+[data-testid="stMetric"] {
+    background: linear-gradient(
+        145deg,
+        #182133,
+        #111827
+    );
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 24px;
+    min-height: 120px;
+    transition: all 0.2s ease;
+}
+
+[data-testid="stMetric"]:hover {
+    border-color: var(--primary);
+    transform: translateY(-2px);
+}
+
+[data-testid="stMetricValue"] {
+    color: #A5B4FC;
+    font-size: 32px;
+    font-weight: 800;
+}
+
+[data-testid="stMetricLabel"] {
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 500;
+}
+
+
+
+.stButton > button,
+.stDownloadButton > button {
+    background: #6366F1;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.stButton > button:hover,
+.stDownloadButton > button:hover {
+    background: #818CF8;
+    color: white;
+    border: none;
+}
+
+[data-testid="stDataFrame"] {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+
+[data-testid="stExpander"] {
+    background: var(--surface);
+    border-radius: 12px;
+    border: 1px solid var(--border);
+}
+
+
+[data-baseweb="select"] {
+    border-radius: 8px;
+}
+
+[data-testid="stNumberInput"] {
+    border-radius: 8px;
+}
+
+
+hr {
+    border-color: var(--border);
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+
+::-webkit-scrollbar {
+    width: 7px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #354158;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--background);
+}
+
+.brand-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.brand-icon {
+    width: 44px;
+    height: 44px;
+    background: linear-gradient(
+        135deg,
+        #6366F1,
+        #8B5CF6
+    );
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    color: white;
+}
+
+.brand-title {
+    font-size: 24px;
+    font-weight: 800;
+    color: #F8FAFC;
+    letter-spacing: -1px;
+}
+
+.brand-subtitle {
+    font-size: 11px;
+    color: #94A3B8;
+    letter-spacing: 1px;
+}
+
+[data-testid="stHeader"] {
+    background-color: #0B0F19;
+}
+
+[data-testid="stToolbar"] {
+    visibility: hidden;
+}
+
+.block-container {
+    padding-top: 2.5rem;
+}
+
+h1 {
+    margin-bottom: 4px !important;
+    letter-spacing: -1.8px;
+}
+
+[data-testid="stPlotlyChart"] {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+    background: #111827;
+    border: 1px solid #263247;
+    border-radius: 14px;
+    padding: 0 !important;
+}
+
+[data-testid="stPlotlyChart"] > div {
+    width: 100% !important;
+    max-width: 100% !important;
+}
+
+[data-testid="stColumn"] {
+    min-width: 0 !important;
+}
+
+[data-testid="stSidebar"] a {
+    color: #A5B4FC;
+    text-decoration: none;
+}
+
+[data-testid="stSidebar"] a:hover {
+    color: #FFFFFF;
+}
+
+
+[data-testid="stProgress"] {
+    margin: 12px 0;
+}
+
+::selection {
+    background: #6366F1;
+    color: white;
+}
+
+
+.custom-footer {
+    text-align: center;
+    color: #64748B;
+    font-size: 12px;
+    padding: 24px 0;
+    border-top: 1px solid #263247;
+    margin-top: 40px;
+}
+
